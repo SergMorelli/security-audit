@@ -294,6 +294,41 @@ translation_key: documents
             <img src="https://www.google.com/s2/favicons?sz=32&domain=coursera.org" alt="Coursera" class="w-4 h-4 rounded-sm">
             Coursera
           </span>
+          <span class="text-sm text-gray-400">Edureka</span>
+        </div>
+
+        <h3 class="doc-title text-xl font-bold text-white mb-3 leading-snug">
+          Building Your First AI Agent with LangChain
+        </h3>
+        <p class="text-sm text-gray-400 mb-5">Completed <time datetime="2026-12-08">December 8, 2026</time></p>
+
+        <div class="border-t border-slate-700/60 mb-3"></div>
+
+        <div class="cert-actions">
+          <a href="https://www.coursera.org/account/accomplishments/verify/QF3XTMB1YWK1" target="_blank" rel="noopener noreferrer" class="cert-action-btn primary">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            Verify on Coursera
+          </a>
+          <button type="button" class="cert-action-btn"
+            onclick="var p=this.closest('.doc-card').querySelector('.cert-pdf-preview');var o=p.classList.toggle('open');this.textContent=o?'\u25b2 Hide Preview':'\u25bc Preview PDF';"
+          >
+            &#9660; Preview PDF
+          </button>
+        </div>
+
+        <div class="cert-pdf-preview">
+          <iframe src="{{ '/sertificate/Coursera QF3XTMB1YWK1.pdf' | relative_url }}" class="w-full" style="height:520px;" title="Certificate PDF preview" loading="lazy"></iframe>
+        </div>
+
+      </div>
+
+      <div class="doc-card rounded-xl p-6 mt-6">
+
+        <div class="flex items-center justify-between flex-wrap gap-3 mb-5">
+          <span class="cert-badge">
+            <img src="https://www.google.com/s2/favicons?sz=32&domain=coursera.org" alt="Coursera" class="w-4 h-4 rounded-sm">
+            Coursera
+          </span>
           <div class="flex items-center gap-2">
             <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" class="rounded-sm bg-white/95" style="width:46px;height:23px;max-width:46px;max-height:23px;object-fit:contain;display:block;" title="IBM (International Business Machines)">
             <img src="https://www.google.com/s2/favicons?sz=32&domain=credly.com" alt="Credly" class="w-7 h-7 rounded-sm" title="Credly">
